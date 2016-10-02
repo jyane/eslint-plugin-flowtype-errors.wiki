@@ -24,7 +24,7 @@ Create a `.flowconfig` with:
 .*/git/.*
 ```
 
-Create a `.flowconfig` with:
+Create a `.eslintrc` with:
 ```js
 {
   "parser": "babel-eslint",
